@@ -260,7 +260,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
       const paymentIntent = await stripe.paymentIntents.create({
         amount,
-        currency: 'usd',
+        currency: 'idr',
         automatic_payment_methods: { enabled: true },
         metadata: {
           auctionId: auction.id,

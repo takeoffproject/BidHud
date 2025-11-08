@@ -297,9 +297,9 @@ export default function Dashboard() {
               <CardContent className="py-12 text-center">
                 <Package className="w-12 h-12 mx-auto mb-4 text-muted-foreground" />
                 <p className="text-lg font-medium mb-2">No active auctions</p>
-                <p className="text-muted-foreground mb-4">Start selling by creating your first auction</p>
+                <p className="text-muted-foreground mb-4">Mulai jual dengan lelang pertamamu</p>
                 <Link href="/create">
-                  <Button data-testid="button-create-first">Create Auction</Button>
+                  <Button data-testid="button-create-first">Buat Lelang</Button>
                 </Link>
               </CardContent>
             </Card>

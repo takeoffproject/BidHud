@@ -24,12 +24,12 @@ import cameraImage from '@assets/generated_images/vintage_film_camera_9b864003.p
 import laptopImage from '@assets/generated_images/gaming_laptop_cb1dc5d6.png';
 import handbagImage from '@assets/generated_images/designer_leather_handbag_b1f58b5a.png';
 
-const categories = ['Electronics', 'Fashion', 'Collectibles', 'Jewelry', 'Art', 'Sports'];
-const conditions = ['New', 'Like New', 'Very Good', 'Good', 'Fair'];
+const categories = ['Electronics', 'Fashion', 'Koleksi', 'Jewelry', 'Art', 'Alat Olahraga'];
+const conditions = ['Baru', 'Bekas',];
 const durations = [
   { label: '3 Days', days: 3 },
   { label: '5 Days', days: 5 },
-  { label: '7 Days', days: 7 },
+  
   { label: '10 Days', days: 10 },
 ];
 
@@ -97,8 +97,8 @@ export default function CreateAuction() {
   return (
     <div className="container mx-auto px-4 py-8 max-w-4xl">
       <div className="mb-8">
-        <h1 className="text-4xl font-bold mb-2" data-testid="heading-create">Create Auction</h1>
-        <p className="text-muted-foreground">List your item and start receiving bids</p>
+        <h1 className="text-4xl font-bold mb-2" data-testid="heading-create">Buat Lelang</h1>
+        <p className="text-muted-foreground">List barangmu dan mulai dapatkan penawaran</p>
       </div>
 
       <div className="grid lg:grid-cols-3 gap-6">
@@ -108,7 +108,7 @@ export default function CreateAuction() {
               <Card>
                 <CardHeader>
                   <CardTitle>Item Details</CardTitle>
-                  <CardDescription>Provide information about your item</CardDescription>
+                  <CardDescription>Jelaskan Barang yang Mau Kamu Lelang</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <FormField
@@ -118,7 +118,7 @@ export default function CreateAuction() {
                       <FormItem>
                         <FormLabel>Title</FormLabel>
                         <FormControl>
-                          <Input placeholder="e.g., Vintage Rolex Watch" {...field} data-testid="input-title" />
+                          <Input placeholder="contoh, Jam Vintage Bekas" {...field} data-testid="input-title" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -220,8 +220,8 @@ export default function CreateAuction() {
 
               <Card>
                 <CardHeader>
-                  <CardTitle>Pricing & Duration</CardTitle>
-                  <CardDescription>Set your starting price and auction length</CardDescription>
+                  <CardTitle>Harga & Durasi</CardTitle>
+                  <CardDescription>Set harga awal dan durasi lelang</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <div className="grid sm:grid-cols-2 gap-4">
@@ -230,7 +230,7 @@ export default function CreateAuction() {
                       name="startingPrice"
                       render={({ field }) => (
                         <FormItem>
-                          <FormLabel>Starting Price</FormLabel>
+                          <FormLabel>Harga awal</FormLabel>
                           <FormControl>
                             <div className="relative">
                               <span className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground">$</span>

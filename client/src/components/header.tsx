@@ -30,7 +30,7 @@ export function Header() {
               data-testid="button-nav-create"
             >
               <Plus className="w-4 h-4" />
-              Create Auction
+              Buat Lelang
             </Button>
           </Link>
           <Link href="/dashboard">

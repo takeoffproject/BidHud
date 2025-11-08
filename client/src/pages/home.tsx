@@ -58,21 +58,22 @@ export default function Home() {
         <div className="container mx-auto px-4 py-16">
           <div className="max-w-3xl mx-auto text-center space-y-4">
             <h1 className="text-5xl md:text-6xl font-bold" data-testid="heading-hero">
-              Find Your Next Treasure
+              Lelang Barang Terbaik
+        
             </h1>
             <p className="text-xl text-muted-foreground">
-              Bid on exclusive items from trusted sellers worldwide
+              Tawar atau lelang barang dengan harga terbaik
             </p>
             
             <div className="flex gap-4 justify-center pt-4">
               <div className="text-center">
                 <div className="text-3xl font-bold text-primary" data-testid="stat-active-auctions">{activeAuctionCount}</div>
-                <div className="text-sm text-muted-foreground">Active Auctions</div>
+                <div className="text-sm text-muted-foreground">Lelang Aktif</div>
               </div>
               <div className="w-px bg-border" />
               <div className="text-center">
                 <div className="text-3xl font-bold text-primary" data-testid="stat-total-bids">{totalBids}</div>
-                <div className="text-sm text-muted-foreground">Total Bids</div>
+                <div className="text-sm text-muted-foreground">Penawaran Aktif</div>
               </div>
             </div>
           </div>
@@ -84,7 +85,7 @@ export default function Home() {
           <div className="relative flex-1">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
-              placeholder="Search auctions..."
+              placeholder="Cari lelang..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="pl-10"
